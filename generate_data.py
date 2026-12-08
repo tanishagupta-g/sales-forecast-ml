@@ -24,7 +24,7 @@ BASE_PRICE  = {
 }
 CHANNELS    = ["Online", "Retail Store", "Wholesale"]
 DISCOUNT_MAP = {"Online": 0.12, "Retail Store": 0.05, "Wholesale": 0.18}
-
+#funcition defind 
 def seasonal_factor(month):
     # Higher sales in Oct-Dec (festive), dip in Feb-Mar
     factors = {1:0.85, 2:0.78, 3:0.80, 4:0.88, 5:0.90, 6:0.92,
